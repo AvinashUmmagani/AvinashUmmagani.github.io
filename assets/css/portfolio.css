@@ -37,6 +37,9 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 .theme-toggle svg { width: 19px; height: 19px; flex-shrink: 0; }
 .theme-sun { display: none; }
 .menu-toggle { display: none; }
+.menu-close { display: none; }
+.menu-open .menu-bars { display: none; }
+.menu-open .menu-close { display: block; }
 .hero { padding: 86px 0 54px; position: relative; background: radial-gradient(ellipse at 85% 20%, var(--accent-soft), transparent 58%); }
 .hero-grid { display: grid; grid-template-columns: 1.3fr 1fr; align-items: center; gap: 64px; }
 .eyebrow, .section-eyebrow { font-family: var(--mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
@@ -155,16 +158,21 @@ footer .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
 @media (max-width: 760px) {
   html { scroll-padding-top: 88px; }
   .wrap { padding: 0 22px; }
-  .topnav .wrap { min-height: 68px; flex-wrap: wrap; gap: 0; }
-  .mark-name { display: inline; font-size: 14px; }
-  .has-menu .menu-toggle { display: inline-flex; align-items: center; gap: 9px; min-height: 44px; padding: 6px 11px; background: var(--paper); color: var(--ink); border: 1px solid var(--line); border-radius: 8px; cursor: pointer; font-size: 12px; }
-  .menu-toggle svg { width: 18px; height: 18px; }
+  .topnav .wrap { min-height: 64px; flex-wrap: wrap; gap: 0; }
+  .mark { gap: 10px; }
+  .mark-symbol { width: 36px; height: 36px; display: grid; place-items: center; padding: 0; border-radius: 10px; font-size: 17px; }
+  .mark-name { display: inline; font-size: 15px; letter-spacing: -.025em; }
+  .has-menu .menu-toggle { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 10px; background: transparent; color: var(--ink); border: 0; border-radius: 10px; cursor: pointer; margin-right: -8px; }
+  .menu-toggle:hover, .menu-open .menu-toggle { background: var(--accent-soft); color: var(--accent); }
+  .menu-toggle svg { width: 22px; height: 22px; }
   .topnav ul { width: 100%; flex-wrap: wrap; padding: 12px 0 18px; gap: 6px 18px; border-top: 1px solid var(--line); }
-  .has-menu ul { display: none; }
+  .has-menu ul { display: none; position: absolute; top: calc(100% + 8px); left: 16px; right: 16px; width: auto; max-height: calc(100dvh - 88px); overflow-y: auto; padding: 12px; gap: 4px 12px; background: var(--paper); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 16px 40px #182b3a24; }
   .has-menu.menu-open ul { display: flex; }
-  .topnav ul li { flex-basis: calc(50% - 9px); }
-  .topnav ul a { width: 100%; min-height: 46px; font-size: 14px; }
-  .topnav .nav-resume { justify-content: center; }
+  .topnav ul li { flex-basis: 100%; }
+  .topnav ul a { width: 100%; min-height: 44px; font-size: 14px; padding: 8px 12px; border-radius: 8px; }
+  .topnav ul a:hover, .topnav ul a[aria-current] { background: var(--accent-soft); text-decoration: none; }
+  .topnav ul li:nth-last-child(-n+2) { flex-basis: calc(50% - 6px); margin-top: 8px; }
+  .topnav .nav-resume { justify-content: center; min-height: 44px; }
   .topnav ul li:last-child { display: flex; justify-content: flex-end; }
   .theme-toggle { width: 44px; height: 44px; }
   .hero { padding: 48px 0 40px; }
@@ -206,8 +214,6 @@ footer .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
 }
 @media (max-width: 420px) {
   .wrap { padding: 0 18px; }
-  .mark-name { font-size: 12px; }
-  .mark { gap: 8px; }
   .eyebrow { font-size: 10px; letter-spacing: .06em; }
   .hero-links { flex-direction: column; align-items: stretch; }
   .intro-strip { grid-template-columns: 1fr; padding: 0 20px; }
