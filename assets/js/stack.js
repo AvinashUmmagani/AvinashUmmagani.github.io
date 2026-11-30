@@ -54,4 +54,30 @@
     });
   });
   clear.addEventListener('click', function () { apply(null, false); });
+
+  // Light up the matching 3D slab while a layer is focused, hovered, or selected.
+  var stage = document.querySelector('.stage');
+  var slabs = Array.from(document.querySelectorAll('.slab'));
+  function spotlight(key) {
+    var k = key || active;
+    if (!stage) return;
+    if (k) stage.dataset.focus = k; else delete stage.dataset.focus;
+    slabs.forEach(function (slab) { slab.classList.toggle('is-focus', slab.dataset.slab === k); });
+  }
+  layers.forEach(function (layer, index) {
+    ['mouseenter', 'focus'].forEach(function (type) {
+      layer.addEventListener(type, function () { spotlight(layer.dataset.layer); });
+    });
+    ['mouseleave', 'blur'].forEach(function (type) {
+      layer.addEventListener(type, function () { spotlight(null); });
+    });
+    // TV-remote style: up and down arrows move between layers.
+    layer.addEventListener('keydown', function (event) {
+      var next = null;
+      if (event.key === 'ArrowDown') next = layers[Math.min(index + 1, layers.length - 1)];
+      if (event.key === 'ArrowUp') next = layers[Math.max(index - 1, 0)];
+      if (next) { event.preventDefault(); next.focus(); }
+    });
+    layer.addEventListener('click', function () { spotlight(null); });
+  });
 }());

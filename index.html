@@ -33,7 +33,7 @@
 <header class="hero" id="top">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <h1>Avinash Ummagani</h1>
+      <h1>Avinash<br>Ummagani</h1>
       <p class="hero-lede">I build Android TV apps and the AOSP system software underneath them.</p>
       <p class="hero-meta">Associate Software Engineer at Caavo Labs. <span id="experience-duration">5+ years</span> of Android experience, based in Hyderabad, India.</p>
       <div class="hero-actions">
@@ -44,29 +44,21 @@
     </div>
 
     <figure class="stack" aria-labelledby="stack-caption">
-      <figcaption id="stack-caption">Where my work sits in the Android stack. Pick a layer to see the work behind it.</figcaption>
+      <div class="stage" aria-hidden="true">
+        <div class="tower">
+          <div class="slab" data-slab="hardware"></div>
+          <div class="slab" data-slab="native"></div>
+          <div class="slab" data-slab="platform"></div>
+          <div class="slab" data-slab="apps"></div>
+        </div>
+      </div>
       <ol class="stack-layers">
-        <li><button class="layer" type="button" data-layer="apps" aria-pressed="false">
-          <span class="layer-name">Apps</span>
-          <span class="layer-detail">Video calling, onboarding, media sharing, Kotlin and Leanback UI</span>
-          <span class="layer-count" data-count="apps"></span>
-        </button></li>
-        <li><button class="layer" type="button" data-layer="platform" aria-pressed="false">
-          <span class="layer-name">Platform</span>
-          <span class="layer-detail">Android 11 AOSP, 20+ privileged system apps, TV Input Framework, AIDL</span>
-          <span class="layer-count" data-count="platform"></span>
-        </button></li>
-        <li><button class="layer" type="button" data-layer="native" aria-pressed="false">
-          <span class="layer-name">Native</span>
-          <span class="layer-detail">WebRTC built from source, Surface and DMA-BUF memory</span>
-          <span class="layer-count" data-count="native"></span>
-        </button></li>
-        <li><button class="layer" type="button" data-layer="hardware" aria-pressed="false">
-          <span class="layer-name">Hardware</span>
-          <span class="layer-detail">HDMI-CEC, IR, Bluetooth LE, camera and microphone</span>
-          <span class="layer-count" data-count="hardware"></span>
-        </button></li>
+        <li><button class="layer" type="button" data-layer="apps" aria-pressed="false"><span class="layer-name">Apps</span><span class="layer-count" data-count="apps"></span><span class="layer-detail">Video calling, onboarding, media sharing, Leanback UI</span></button></li>
+        <li><button class="layer" type="button" data-layer="platform" aria-pressed="false"><span class="layer-name">Platform</span><span class="layer-count" data-count="platform"></span><span class="layer-detail">Android 11 AOSP, 20+ privileged system apps, TV Input Framework</span></button></li>
+        <li><button class="layer" type="button" data-layer="native" aria-pressed="false"><span class="layer-name">Native</span><span class="layer-count" data-count="native"></span><span class="layer-detail">WebRTC built from source, Surface and DMA-BUF memory</span></button></li>
+        <li><button class="layer" type="button" data-layer="hardware" aria-pressed="false"><span class="layer-name">Hardware</span><span class="layer-count" data-count="hardware"></span><span class="layer-detail">HDMI-CEC, IR, Bluetooth LE, camera and microphone</span></button></li>
       </ol>
+      <figcaption id="stack-caption">My work across the Android stack. <span class="hint-keys">Use <kbd>↑</kbd> <kbd>↓</kbd> like a TV remote and <kbd>Enter</kbd> to see the work on a layer.</span><span class="hint-touch">Tap a layer to see the work behind it.</span></figcaption>
     </figure>
   </div>
 </header>
@@ -82,7 +74,7 @@
 
       <ol class="timeline">
         <li class="role">
-          <div class="role-when"><p>Oct 2026 – Present</p></div>
+          <div class="role-when"><p>Oct 2026 – Present<br><span class="tag">Promoted</span></p></div>
           <div class="role-body">
             <h3>Associate Software Engineer</h3>
             <p class="role-org">Caavo Labs, Remote Caregiving System. Bengaluru, India (remote)</p>
