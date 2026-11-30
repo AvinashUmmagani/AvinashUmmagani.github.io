@@ -3,56 +3,75 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<script src="assets/js/theme.js"></script>
 <title>Avinash Ummagani, Android engineer</title>
 <meta name="description" content="Avinash Ummagani, Android engineer with 5+ years building Android TV apps and AOSP system software in Kotlin and Java." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="assets/css/portfolio.css" />
 <link rel="icon" href="assets/img/favicon.png" />
 </head>
 <body>
-<a class="skip-link" href="#main-content">Skip to content</a>
-<div class="page">
-  <header class="intro">
-    <div class="top">
-      <p class="name">Avinash Ummagani</p>
-      <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme" aria-pressed="false"><svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 13.1A8.5 8.5 0 0 1 10.9 3.5a8.5 8.5 0 1 0 9.6 9.6Z"/></svg><svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></button>
-    </div>
-    <h1>Android engineer who owns features end to end, from idea to stable release.</h1>
-    <p class="lede">Associate Software Engineer at JubileeTV, with <span id="experience-duration">5+ years</span> of Android experience in Kotlin and Java. Based in Hyderabad, India.</p>
-    <nav class="links" aria-label="Resume and contact">
-      <a href="assets/docs/Avinash_Ummagani_Resume.pdf" download>Download resume (PDF)</a>
-      <a href="https://linkedin.com/in/avinash-ummagani">LinkedIn</a>
-      <a href="mailto:avinash.ummagani@gmail.com">avinash.ummagani@gmail.com</a>
-    </nav>
-  </header>
+<a class="skip-link" href="#main">Skip to content</a>
 
-  <main id="main-content" tabindex="-1">
-    <section aria-labelledby="experience-title">
-      <h2 id="experience-title">Experience</h2>
-      <div class="company">
-        <p class="company-name">JubileeTV <span>Remote Caregiving System, Bengaluru (remote)</span></p>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#top">Avinash Ummagani</a>
+    <nav aria-label="Sections">
+      <ul class="nav-links">
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-dark btn-small" href="assets/docs/Avinash_Ummagani_Resume.pdf" download>Resume</a>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <section class="hero wrap" id="top">
+    <p class="badge"><span aria-hidden="true"></span>Associate Software Engineer at JubileeTV</p>
+    <h1>Android engineer who owns features end to end, from idea to stable release.</h1>
+    <p class="lede"><span id="experience-duration">5+ years</span> building Android TV apps and AOSP system software in Kotlin and Java. Based in Hyderabad, India.</p>
+    <div class="actions">
+      <a class="btn btn-accent" href="assets/docs/Avinash_Ummagani_Resume.pdf" download>Download resume</a>
+      <a class="btn btn-light" href="mailto:avinash.ummagani@gmail.com">Email me</a>
+      <a class="btn btn-light" href="https://linkedin.com/in/avinash-ummagani">LinkedIn</a>
+    </div>
+  </section>
+
+  <section class="wrap" aria-label="Highlights">
+    <ul class="highlights">
+      <li><strong>2× faster</strong><span>Feature delivery with an AI-first workflow</span></li>
+      <li><strong>50%+ lower</strong><span>Calling costs after moving to in-house WebRTC</span></li>
+      <li><strong>20+ apps</strong><span>Split from one monolith in the Android 11 AOSP migration</span></li>
+    </ul>
+  </section>
+
+  <section class="wrap section" id="experience" aria-labelledby="experience-title">
+    <h2 id="experience-title">Experience</h2>
+    <div class="roles">
       <article class="role">
-        <p class="when">Oct 2026 – Present</p>
-        <div>
+        <div class="role-head">
+          <p class="when">Oct 2026 – Present</p>
           <h3>Associate Software Engineer</h3>
-          <p class="org">Promoted October 2026</p>
-          <ul>
+          <p class="org">JubileeTV</p>
+        </div>
+        <ul>
             <li>Shipped features in about half the time with AI-first development: drafted implementation plans with AI and refined them against requirements, built UI from Figma via MCP, and used AI for debugging and code review</li>
             <li>Paired every change with generated test cases and Appium/Robot Framework automation</li>
             <li>Replaced OpenTok with in-house WebRTC calling and screen sharing, cutting third-party calling costs by over 50%</li>
             <li>Fixed a backend overload during fleet-wide OTA updates caused by a thundering herd of boot-time API calls</li>
-          </ul>
-        </div>
+        </ul>
       </article>
       <article class="role">
-        <p class="when">Apr 2022 – Sep 2026</p>
-        <div>
+        <div class="role-head">
+          <p class="when">Apr 2022 – Sep 2026</p>
           <h3>Software Engineer</h3>
-          <p class="org">Android TV and AOSP platform</p>
-          <ul>
+          <p class="org">JubileeTV</p>
+        </div>
+        <ul>
             <li>Migrated the platform from Android 6 to Android 11 AOSP with the system team, splitting the monolith into 20+ privileged system APKs built with Soong and Gradle, so a crash in one no longer took down others</li>
             <li>Kept the split apps in sync by designing and building a shared state service on ContentProvider, with AIDL and broadcasts for cross-process updates</li>
             <li>Fixed a memory leak in one-way WebRTC streaming by tracing per-session DMA-BUF growth to an unreleased Surface, ending allocation failures that forced device restarts</li>
@@ -65,57 +84,62 @@
             <li>Built real-time event detection by feeding CameraX image-analysis frames and microphone audio into ML models</li>
             <li>Built cloud-backed photo and video sharing from family members using Glide and ExoPlayer</li>
             <li>Built a custom TV notification system, on-device bug reporting, and network-aware batched analytics uploads</li>
-          </ul>
-        </div>
+        </ul>
       </article>
-      </div>
-      <div class="company">
-        <p class="company-name">Tata Consultancy Services <span>Enterprise CRM, Hyderabad</span></p>
       <article class="role">
-        <p class="when">Jul 2021 – Apr 2022</p>
-        <div>
+        <div class="role-head">
+          <p class="when">Jul 2021 – Apr 2022</p>
           <h3>Systems Engineer</h3>
-          <p class="org">Salesforce CRM</p>
-          <ul>
+          <p class="org">Tata Consultancy Services</p>
+        </div>
+        <ul>
             <li>Worked directly with clients and business owners to clarify requirements for an enterprise Salesforce CRM</li>
             <li>Built the requested features and resolved defects, taking each through QA validation in Agile sprints</li>
-          </ul>
-        </div>
+        </ul>
       </article>
+    </div>
+  </section>
+
+  <section class="wrap section" id="skills" aria-labelledby="skills-title">
+    <h2 id="skills-title">Skills</h2>
+    <div class="skills">
+      <div class="skill-group"><h3>Languages</h3><ul><li>Kotlin (Coroutines, Flow, Channels)</li><li>Java</li><li>Python</li></ul></div>
+      <div class="skill-group"><h3>Android Platform</h3><ul><li>AOSP</li><li>Privileged System Apps</li><li>AIDL</li><li>ContentProvider</li><li>TV Input Framework</li></ul></div>
+      <div class="skill-group"><h3>Android Apps and TV</h3><ul><li>Android SDK</li><li>Android TV</li><li>Jetpack Compose</li><li>Leanback</li><li>WorkManager</li></ul></div>
+      <div class="skill-group"><h3>Architecture and Data</h3><ul><li>MVVM</li><li>Multi-module Architecture</li><li>Hilt</li><li>Dagger 2</li><li>Room</li><li>SQLite</li><li>DataStore</li></ul></div>
+      <div class="skill-group"><h3>Networking and Connectivity</h3><ul><li>Retrofit</li><li>OkHttp</li><li>Socket.IO</li><li>MQTT</li><li>Bluetooth Low Energy (BLE)</li><li>Wi-Fi</li><li>HDMI-CEC</li><li>IR</li></ul></div>
+      <div class="skill-group"><h3>Media and Communication</h3><ul><li>WebRTC</li><li>OpenTok</li><li>Zoom Meeting SDK</li><li>ExoPlayer</li><li>Glide</li><li>CameraX</li></ul></div>
+      <div class="skill-group"><h3>Testing and Diagnostics</h3><ul><li>Appium</li><li>Robot Framework</li><li>Android Profiler</li><li>ADB</li><li>Logcat</li><li>Firebase Crashlytics</li><li>LeakCanary</li></ul></div>
+      <div class="skill-group"><h3>Build and Version Control</h3><ul><li>Gradle</li><li>Soong</li><li>Repo</li><li>Jenkins</li><li>R8/ProGuard</li><li>Git</li><li>Gerrit</li></ul></div>
+      <div class="skill-group"><h3>AI-First Development</h3><ul><li>AI Coding Agents</li><li>AI Code Review</li><li>AI Test Generation</li><li>Figma MCP</li></ul></div>
+    </div>
+  </section>
+
+  <section class="wrap section education" id="education" aria-labelledby="education-title">
+    <h2 id="education-title">Education</h2>
+    <p>B.Tech, Electronics and Communication Engineering, 2021<br /><span>VNR Vignana Jyothi Institute of Engineering and Technology, Hyderabad. CGPA 9.5 / 10</span></p>
+  </section>
+
+  <section class="wrap" id="contact" aria-labelledby="contact-title">
+    <div class="contact">
+      <div>
+        <h2 id="contact-title">Let’s talk.</h2>
+        <p>The quickest way to reach me is email.</p>
       </div>
-    </section>
-
-    <section aria-labelledby="skills-title">
-      <h2 id="skills-title">Skills</h2>
-      <dl class="skills">
-        <div><dt>Languages</dt><dd>Kotlin (Coroutines, Flow, Channels), Java, Python</dd></div>
-        <div><dt>Android Platform</dt><dd>AOSP, Privileged System Apps, AIDL, ContentProvider, TV Input Framework</dd></div>
-        <div><dt>Android Apps and TV</dt><dd>Android SDK, Android TV, Jetpack Compose, Leanback, WorkManager</dd></div>
-        <div><dt>Architecture and Data</dt><dd>MVVM, Multi-module Architecture, Hilt, Dagger 2, Room, SQLite, DataStore</dd></div>
-        <div><dt>Networking and Connectivity</dt><dd>Retrofit, OkHttp, Socket.IO, MQTT, Bluetooth Low Energy (BLE), Wi-Fi, HDMI-CEC, IR</dd></div>
-        <div><dt>Media and Communication</dt><dd>WebRTC, OpenTok, Zoom Meeting SDK, ExoPlayer, Glide, CameraX</dd></div>
-        <div><dt>Testing and Diagnostics</dt><dd>Appium, Robot Framework, Android Profiler, ADB, Logcat, Firebase Crashlytics, LeakCanary</dd></div>
-        <div><dt>Build and Version Control</dt><dd>Gradle, Soong, Repo, Jenkins, R8/ProGuard, Git, Gerrit</dd></div>
-        <div><dt>AI-First Development</dt><dd>AI Coding Agents, AI Code Review, AI Test Generation, Figma MCP</dd></div>
-      </dl>
-    </section>
-
-    <section aria-labelledby="education-title">
-      <h2 id="education-title">Education</h2>
-      <div class="edu">
-        <p class="edu-degree">B.Tech, Electronics and Communication Engineering</p>
-        <p class="org">VNR Vignana Jyothi Institute of Engineering and Technology, Hyderabad. 2021, CGPA 9.5 / 10</p>
+      <div class="actions">
+        <a class="btn btn-white" href="mailto:avinash.ummagani@gmail.com">avinash.ummagani@gmail.com</a>
+        <a class="btn btn-ghost" href="https://linkedin.com/in/avinash-ummagani">LinkedIn</a>
       </div>
-    </section>
+    </div>
+  </section>
+</main>
 
-    <section aria-labelledby="contact-title">
-      <h2 id="contact-title">Get in touch</h2>
-      <p class="contact">Email <a href="mailto:avinash.ummagani@gmail.com">avinash.ummagani@gmail.com</a> or find me on <a href="https://linkedin.com/in/avinash-ummagani">LinkedIn</a>.</p>
-    </section>
-  </main>
+<footer class="wrap footer">
+  <span>© 2026 Avinash Ummagani</span>
+  <a href="#top">Back to top</a>
+</footer>
 
-  <footer><p>© 2026 Avinash Ummagani</p></footer>
-</div>
 <script src="assets/js/experience.js"></script>
+<script src="assets/js/nav.js"></script>
 </body>
 </html>
